@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Muhammed Yaseen – Portfolio</title>
+  <meta name="description" content="Portfolio of Muhammed Yaseen – MBA (Business Analytics). Projects, experience, education, skills and contact." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0d10; --card:#12161b; --muted:#9aa4b2; --text:#e8edf2; --brand:#f4b400; --line:#1f2833;
+      --chip:#1a212b; --chip-text:#cbd5e1;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:auto;padding:24px}
+    .grid{display:grid;gap:24px}
+    .hero{display:grid;grid-template-columns:160px 1fr;gap:24px;align-items:center;padding:24px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg, rgba(244,180,0,.06), rgba(18,22,27,1));}
+    .avatar{width:160px;height:160px;border-radius:16px;object-fit:cover;border:2px solid var(--brand);background:#20262e}
+    .name{font-size:clamp(28px,4vw,40px);font-weight:800;letter-spacing:.3px}
+    .title{font-weight:600;color:var(--brand);text-transform:uppercase;letter-spacing:2px;margin-top:4px}
+    .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+    .btn{padding:12px 16px;border-radius:12px;border:1px solid var(--line);background:#0f141a;color:var(--text);display:inline-flex;align-items:center;gap:10px;font-weight:600}
+    .btn.brand{background:var(--brand);color:#111}
+    .btn:hover{filter:brightness(1.05)}
+    .section{border:1px solid var(--line);border-radius:16px;padding:20px;background:var(--card)}
+    .section h2{margin:0 0 16px;font-size:22px}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .chip{display:inline-flex;gap:8px;align-items:center;background:var(--chip);color:var(--chip-text);padding:8px 12px;border-radius:999px;border:1px solid #263041}
+    .chips{display:flex;flex-wrap:wrap;gap:10px}
+    .item{padding:14px 16px;border-radius:12px;border:1px solid #1d252f;background:#0f141a}
+    .item h3{margin:0 0 6px;font-size:16px}
+    .item .meta{color:var(--muted);font-size:13px}
+    .kbd{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#0b0f14;border:1px solid #1c2430;padding:2px 8px;border-radius:8px}
+    .footer{color:var(--muted);font-size:13px;text-align:center;margin:28px 0 10px}
+    img.logo{height:18px;vertical-align:-3px;opacity:.9}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+    .gallery img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;border:1px solid var(--line);background:#20262e}
+    @media (max-width:720px){.hero{grid-template-columns:1fr}.avatar{width:120px;height:120px;margin:0 auto}.two-col{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container grid">
+
+    <!-- HERO -->
+    <header class="hero">
+      <!-- Replace src with your best portrait -->
+      <img class="avatar" src="assets/images/muhammed-yaseen.jpg" alt="Portrait of Muhammed Yaseen" />
+      <div>
+        <div class="name">Muhammed Yaseen</div>
+        <div class="title">MBA – Business Analytics</div>
+        <p style="color:var(--muted);max-width:70ch;margin:8px 0 0">Motivated MBA student with a strong interest in marketing and business strategy. Known for being adaptable, dependable, and eager to learn through hands‑on experience.</p>
+        <div class="cta-row">
+          <a class="btn brand" href="#projects" aria-label="Jump to Projects">View Projects</a>
+          <a class="btn" href="#contact" aria-label="Jump to Contact">Contact</a>
+          <a class="btn" href="gray-and-golden-resume-cv.pdf" download>Download CV</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- QUICK STATS -->
+    <section class="section two-col" id="about">
+      <div>
+        <h2>About</h2>
+        <p style="color:var(--muted);line-height:1.7">I enjoy turning data into insights that guide smart business decisions. I’m currently focused on <strong>business analytics</strong> and building a solid toolkit in Excel, SQL and Python (Pandas), while staying hands‑on with real‑world projects.</p>
+        <div class="chips" style="margin-top:10px">
+          <span class="chip" title="Based in">📍 Kannur, Kerala</span>
+          <span class="chip" title="Open to opportunities">🟢 Open to internships</span>
+          <span class="chip">🎯 Marketing & Strategy</span>
+        </div>
+      </div>
+      <div>
+        <h2>Core Skills</h2>
+        <div class="chips">
+          <span class="chip">Communication</span>
+          <span class="chip">Time management</span>
+          <span class="chip">Creativity</span>
+          <span class="chip">Leadership</span>
+          <span class="chip">Adaptable</span>
+          <span class="chip">Curious</span>
+          <!-- Technical skills (edit freely) -->
+          <span class="chip">Excel</span>
+          <span class="chip">SQL</span>
+          <span class="chip">Python (Pandas)</span>
+          <span class="chip">Power BI</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <h2>Experience</h2>
+      <div class="item">
+        <h3>Investment Banking Associate – Intern</h3>
+        <div class="meta">Blue Bird Data Solutions Pvt. Ltd. · Internship</div>
+        <p style="color:var(--muted)">Assisted with data collection and analysis for company/industry research and supported preparation of presentation material. (Add bullets with impact—e.g. <span class="kbd">reduced</span> time to compile comps by 20%.)</p>
+      </div>
+    </section>
+
+    <!-- PROJECTS (Add your analytics/BA work samples here) -->
+    <section class="section" id="projects">
+      <h2>Projects</h2>
+      <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px">
+        <article class="item">
+          <h3>Sales Dashboard – Power BI</h3>
+          <div class="meta">Exploratory analysis · DAX · Visual storytelling</div>
+          <p style="color:var(--muted)">Built an interactive dashboard to monitor revenue, margins and region‑wise trends. Added drill‑downs and what‑if parameters. <em>(Replace with your project and link.)</em></p>
+          <a class="btn" href="#" aria-label="View Project">View</a>
+        </article>
+        <article class="item">
+          <h3>Churn Prediction – Python</h3>
+          <div class="meta">Pandas · Scikit‑learn · Metrics</div>
+          <p style="color:var(--muted)">Modeled customer churn with logistic regression; improved F1 score through feature engineering and class balancing. <em>(Replace with your project.)</em></p>
+          <a class="btn" href="#" aria-label="View Project">View</a>
+        </article>
+        <article class="item">
+          <h3>Market Basket Insights – SQL</h3>
+          <div class="meta">SQL · Cohorts · Association rules</div>
+          <p style="color:var(--muted)">Derived cross‑sell opportunities via association analysis; summarized insights for marketing actions. <em>(Replace.)</em></p>
+          <a class="btn" href="#" aria-label="View Project">View</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATIONS -->
+    <section class="section two-col" id="education">
+      <div>
+        <h2>Education</h2>
+        <div class="item">
+          <h3>MBA – Business Analytics</h3>
+          <div class="meta">(Current) · <em>Add your university & dates</em></div>
+        </div>
+        <div class="item">
+          <h3>Bachelor of Business Administration</h3>
+          <div class="meta">Hindustan Institute of Technology and Science · <em>Add year</em></div>
+        </div>
+        <div class="item">
+          <h3>Higher Secondary (12th)</h3>
+          <div class="meta">Kerala Board · MMHSS, Thalassery · <em>Add year</em></div>
+        </div>
+        <div class="item">
+          <h3>Secondary (10th)</h3>
+          <div class="meta">Kerala Board · MMHSS, Thalassery · <em>Add year</em></div>
+        </div>
+      </div>
+      <div>
+        <h2>Certifications</h2>
+        <div class="item">
+          <h3>Google Data Analytics (Coursera)</h3>
+          <div class="meta"><em>Placeholder – replace with your credentials</em></div>
+        </div>
+        <div class="item">
+          <h3>Microsoft Excel/Power BI</h3>
+          <div class="meta"><em>Placeholder – replace</em></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LANGUAGES & EXTRAS -->
+    <section class="section two-col">
+      <div>
+        <h2>Languages</h2>
+        <div class="chips">
+          <span class="chip">English</span>
+          <span class="chip">Malayalam</span>
+          <span class="chip">Hindi</span>
+          <span class="chip">Tamil</span>
+        </div>
+      </div>
+      <div>
+        <h2>Leadership & Activities</h2>
+        <ul style="margin:0;padding-left:18px;color:var(--muted);line-height:1.8">
+          <li>Add hackathons, case competitions, club roles, volunteer work, etc.</li>
+          <li>Quantify outcomes (e.g., “Led 4‑member team; achieved Top‑5 finish among 60 teams”).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PHOTO GALLERY (optional) -->
+    <section class="section" id="photos">
+      <h2>Photos</h2>
+      <div class="gallery">
+        <!-- Replace these sources with your best photographs -->
+        <img src="assets/images/photo-1.jpg" alt="Portfolio photo 1" />
+        <img src="assets/images/photo-2.jpg" alt="Portfolio photo 2" />
+        <img src="assets/images/photo-3.jpg" alt="Portfolio photo 3" />
+        <img src="assets/images/photo-4.jpg" alt="Portfolio photo 4" />
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <div class="two-col">
+        <div>
+          <div class="item">
+            <h3>Email</h3>
+            <div class="meta"><a href="mailto:yaseenmuneer568@gmail.com">yaseenmuneer568@gmail.com</a></div>
+          </div>
+          <div class="item">
+            <h3>Phone</h3>
+            <div class="meta"><a href="tel:+919778139327">+91 97781 39327</a></div>
+          </div>
+          <div class="item">
+            <h3>Location</h3>
+            <div class="meta">Saidarpalli, Thalassery (TLY), Kannur, Kerala</div>
+          </div>
+        </div>
+        <form class="item" onsubmit="event.preventDefault(); alert('Thanks! I\'ll get back to you soon.');">
+          <h3>Quick Message</h3>
+          <label>Name<br><input required type="text" style="width:100%"/></label><br><br>
+          <label>Email<br><input required type="email" style="width:100%"/></label><br><br>
+          <label>Message<br><textarea required rows="4" style="width:100%"></textarea></label><br><br>
+          <button class="btn brand" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+
+    <p class="footer">© <span id="y"></span> Muhammed Yaseen · Crafted with HTML & CSS · <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Logo_HTML5.png" alt="HTML5 logo"/> HTML5</p>
+  </div>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
